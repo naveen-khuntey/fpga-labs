@@ -1,0 +1,36 @@
+# Verilator build directory
+sim/
+
+# object files
+*.o
+*.d
+
+# verilator generated files
+obj_dir/
+sim/
+waves/
+
+# executables
+V*
+*.exe
+
+# waveform files
+*.vcd
+*.fst
+
+# GTKWave save files
+*.gtkw
+
+# editor temp files
+*~
+*.swp
+
+# logs
+*.log
+
+# core dumps
+core
+core.*
+
+# build artifacts
+build/
